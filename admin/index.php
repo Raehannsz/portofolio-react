@@ -55,7 +55,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="login-card">
             <div class="login-header">
                 <div class="logo">
-                    <span class="logo-icon">⚡</span>
                     <span class="logo-text">Portfolio Admin</span>
                 </div>
                 <h1>Selamat Datang!</h1>
